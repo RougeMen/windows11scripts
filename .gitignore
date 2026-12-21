@@ -1,0 +1,26 @@
+# Passwords, keys and local settings
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+secrets.*
+
+# Logs, backups and temp files
+*.log
+*.tmp
+*.bak
+*.old
+
+# Windows and editor clutter
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Big files that do not belong in a script repo
+*.iso
+*.wim
+*.esd
+*.zip
+*.7z
