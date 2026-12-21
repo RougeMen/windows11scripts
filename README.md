@@ -10,7 +10,7 @@ Scripts for setting up, cleaning and locking down a Windows 11 PC.
 | --- | --- |
 | [`privacy/AthenaLock.bat`](privacy/AthenaLock.bat) | Sets policies that turn off Cortana, Copilot, Recall, telemetry and activity history, checks tracking-related registry keys for changes, then updates apps with winget. |
 | [`privacy/AthenaLock-beta2.bat`](privacy/AthenaLock-beta2.bat) | Test version. Adds Widgets, Game Bar, Firefox, Edge, NVIDIA and Steam settings, installs Chocolatey and game runtimes, and updates all apps. |
-| [`privacy/GDID-block.bat`](privacy/GDID-block.bat) | Turns off the Connected Devices Platform service and clears its local data. |
+| [`privacy/GDID-block.bat`](privacy/GDID-block.bat) | Turns off the Connected Devices Platform service, clears its local data, and removes broken network entries left by older versions. It does not block any network traffic. |
 | [`cleanup/Windows-Deep-Cleaner.ps1`](cleanup/Windows-Deep-Cleaner.ps1) | Clears temp files and the DNS cache, and empties the Recycle Bin. |
 | [`package-managers/install-package-managers-full.ps1`](package-managers/install-package-managers-full.ps1) | Installs Chocolatey, Scoop, Git, vcpkg, MSYS2, Miniconda, uv, pipx, Node.js, pnpm and Bun. |
 | [`package-managers/install-package-managers.ps1`](package-managers/install-package-managers.ps1) | Shorter version of the same installer. |

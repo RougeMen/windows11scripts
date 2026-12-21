@@ -27,7 +27,7 @@ Write-Host "`n[3/8] Checking Scoop..." -ForegroundColor Yellow
 if (!(Get-Command scoop -ErrorAction SilentlyContinue)) {
     $env:SCOOP='C:\Scoop'
     [Environment]::SetEnvironmentVariable('SCOOP', $env:SCOOP, 'Machine')
-    Invoke-Expression (New-Object System.Net.WebClient).DownloadString($S_Ok)
+    Invoke-Expression "& {$((New-Object System.Net.WebClient).DownloadString($S_Ok))} -RunAsAdmin"
 } else { Write-Host "Scoop already installed." -ForegroundColor Green }
 
 # 4. Git
