@@ -1,0 +1,4 @@
+# Keep scripts byte-for-byte as they were saved (Windows line endings included)
+*.bat -text
+*.cmd -text
+*.ps1 -text
